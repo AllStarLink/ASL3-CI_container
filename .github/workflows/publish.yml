@@ -27,6 +27,7 @@ env:
   DEFAULT_AST_VER: '22.12.0'
   DEFAULT_RPT_VER: '3.10.8'
   DEFAULT_PACKAGE_VER: '1'
+  DEFAULT_TESTSUITE_MERGE_DIR: 'usr/src/testsuite'
 
 jobs:
   publish-asterisk-build-asl3-image:
@@ -86,3 +87,4 @@ jobs:
             RPT_VER=${{inputs.rpt-ver || env.DEFAULT_RPT_VER}}
             AST_VER=${{inputs.ast-ver || env.DEFAULT_AST_VER}}
             REL_VER=${{inputs.package-ver || env.DEFAULT_PACKAGE_VER}}
+            TESTSUITE_MERGE_DIR=${{env.DEFAULT_TESTSUITE_MERGE_DIR}}
