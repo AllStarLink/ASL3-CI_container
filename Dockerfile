@@ -23,6 +23,7 @@ RUN pip3 install starpy@git+https://github.com/asterisk/starpy@1.1.1 --break-sys
 ARG REL_VER
 ARG RPT_VER
 ARG AST_VER
+ARG TESTSUITE_MERGE_DIR
 
 RUN test -n "$REL_VER" && \
     test -n "$RPT_VER" && \
@@ -34,6 +35,7 @@ RUN test -n "$REL_VER" && \
 ENV REL_VER=$REL_VER
 ENV RPT_VER=$RPT_VER
 ENV AST_VER=$AST_VER
+ENV TESTSUITE_MERGE_DIR=$TESTSUITE_MERGE_DIR
 
 RUN  git clone https://github.com/AllStarLink/asl3-asterisk.git && \
     ./asl3-asterisk/build-asl3 -t source build package && \
