@@ -39,6 +39,6 @@ ENV TESTSUITE_MERGE_DIR=$TESTSUITE_MERGE_DIR
 
 RUN  git clone https://github.com/AllStarLink/asl3-asterisk.git && \
     ./asl3-asterisk/build-asl3 -t source build package && \
-    cd /usr/src && \
+    cd / && \
     dpkg -i *.deb && \
     rm *.deb 
